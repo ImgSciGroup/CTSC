@@ -4,11 +4,6 @@
 
 本仓库收录 `CTSC-master.zip` 中的原始 Python 源码。数据集、预训练权重、实验输出、IDE 配置和 Python 缓存未纳入版本管理。
 
-## 当前代码状态
-
-**当前源码包缺少 `auxi_funcs/graph_func.py`，尚不能直接完成训练或推理。** `module.py` 和 `model_test.py` 均引用该模块的 `construct_affinity_matrix1_RIEMlocal` 函数，需要从原项目补齐对应实现。压缩包中只有该模块的字节码缓存，仓库未上传缓存，也未用替代算法补造源码。
-
-目前仅完成 Python 源码语法检查，未完成端到端训练、推理或结果复现。下方命令用于说明补齐模块、依赖及数据后的使用方式。
 
 ## 目录结构
 
